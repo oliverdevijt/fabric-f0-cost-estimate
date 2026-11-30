@@ -2,7 +2,7 @@
 
 What would your Fabric capacity cost on **F0** (on-demand / zero-provisioned)? This Fabric notebook takes your **actual usage per workload** from Azure Cost Management, prices it with the F0 on-demand meters from the Azure Retail Prices API, and compares it with what your current SKU costs on pay-as-you-go and on a 1-year reservation.
 
-Background and results: [Are you saving money by scaling Fabric to F0?](https://devijt.com/blog/what-would-f0-cost-you)
+Background and results: [Can you save money by scaling Fabric to F0?](https://devijt.com/blog/what-would-f0-cost-you)
 
 ![Cost per workload: current SKU vs F0](docs/example-chart.png)
 
