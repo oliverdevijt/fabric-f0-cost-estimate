@@ -4,7 +4,7 @@ What would your Fabric capacity cost on **F0** (on-demand / zero-provisioned)? T
 
 Background and results: [Can you save money by scaling Fabric to F0?](https://devijt.com/blog/what-would-f0-cost-you)
 
-![Cost per workload: current SKU vs F0](docs/example-chart.png)
+![Cost per workload: current SKU vs F0](docs/example-chart-annotated.png)
 
 ## What you get
 
